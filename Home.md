@@ -9,7 +9,7 @@
 
 ### Content
 
-* [Core plugin](https://github.com/shanapu/MyStore/wiki/core.md)
+* [Core plugin](https://github.com/shanapu/MyStore/wiki/core)
 * [~~Configs general~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Item config~~](https://github.com/shanapu/MyStore/wiki/ ) - items.txt
     * [~~Earnings config~~](https://github.com/shanapu/MyStore/wiki/ ) - earning.txt
