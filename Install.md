@@ -1,7 +1,7 @@
 # Installation guide
 
 Installing MyStore should be as easy as installing any other sourcemod plugin with MySQL support.
-MyStore is preconfigured and shipped with latest version of [Drixevels Chat-Processor](https://github.com/Drixevel/Chat-Processor), item models, materials & sounds. It can be added with almost no configuration changes for testing.
+~~MyStore is preconfigured and shipped with latest version of [Drixevels Chat-Processor](https://github.com/Drixevel/Chat-Processor), item models, materials & sounds. It can be added with almost no configuration changes for testing.~~
 
 ## Prerequisites
 Basic knowledge in Sourcemod and in handling a cs:go server, using a web browser, unpacking archives, uploading files and using a MySQL database are basic requirements.
@@ -14,7 +14,7 @@ Basic knowledge in Sourcemod and in handling a cs:go server, using a web browser
 
 1. Download the [**latest release**](https://shanapu.de/MyJailbreak/) and unzip somewhere
 2. Open **gameserver** folder and upload the folders ```addons/```, ```cfg/```, ```materials/```, ```models/```, ```particles/``` & ``` sound/``` to **your gameservers** root ```csgo/``` directory  
-3. Open **fastDL** folder and upload the folders ```materials/```, ```models/```, ```particles/``` & ```sound/``` in the fastDL/ directory* to **your FastDownload server**  
+3. ~~Open **fastDL** folder and upload the folders ```materials/```, ```models/```, ```particles/``` & ```sound/``` in the fastDL/ directory* to **your FastDownload server**~~
 4. Open on your server the file ```./addons/sourcemod/configs/database.cfg``` in an editorand add following part:
 ```
 	"mystore"
