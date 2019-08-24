@@ -65,7 +65,7 @@ MyStore only generate the .cfg files in `./cfg/sourcemod/MyStore/` **not in** `.
 ---
 ### Can I use MyStore with SQLite?
 
-Nope, sorry. MyStore only support MySQL.
+Yes, but you can't use all features (e.g. vouchers) for now. I'm working on it. **But, I generally recommend the use of MySQL.**
 
 ---
 ### Can I use plugins/modules from original Zephyrus store?

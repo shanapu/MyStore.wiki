@@ -4,7 +4,7 @@
 ### Important links
 * [**Installation guide**](https://github.com/shanapu/MyStore/wiki/Install)
 * [**Download**](https://shanapu.de/MyStore/)
-* [**FAQ**](https://github.com/shanapu/MyStore/wiki/ )
+* [**FAQ**](https://github.com/shanapu/MyStore/wiki/FAQ)
 * [**Report Bug / Feature Request**](https://github.com/shanapu/MyStore/issues/new/choose)
 
 ### Content
@@ -27,11 +27,11 @@
     * [~~Toplists misc module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Voucher misc module~~](https://github.com/shanapu/MyStore/wiki/ )
 * [~~Item modules general~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Admin item module~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Attachment item module~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Attribute item module~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Bulletsparks item module~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Bullet impact item module~~](https://github.com/shanapu/MyStore/wiki/ )
+    * [~~Admin item module~~](https://github.com/shanapu/MyStore/wiki/ ) - Flags & groups
+    * [~~Attachment item module~~](https://github.com/shanapu/MyStore/wiki/ ) - Hat, masks, wings & ...
+    * [~~Attribute item module~~](https://github.com/shanapu/MyStore/wiki/ ) - Add game perks, commands & ingame items to store item
+    * [~~Bulletsparks item module~~](https://github.com/shanapu/MyStore/wiki/ ) - Bullet sparks on bullet imapct
+    * [~~Bullet impact item module~~](https://github.com/shanapu/MyStore/wiki/ ) - Decals on bullet impact (paintball)
     * [~~Bullet tracer item module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Connect item module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Chat-Processor item module~~](https://github.com/shanapu/MyStore/wiki/ )
@@ -56,6 +56,7 @@
     * [~~Light item module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~MVP sound item module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~No fall damage item module~~](https://github.com/shanapu/MyStore/wiki/ )
+    * [~~No self damage item module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~No reload item module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Painter item module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Parachute item module~~](https://github.com/shanapu/MyStore/wiki/ )
