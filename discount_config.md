@@ -125,9 +125,9 @@ The amount a item will be reduced or increased.
 ##### Examples
 
 `"discount" "10%"` - price will be 10% reduced. E.g. from 1000 credits to 900 credits.  
-`"discount" "33%"` - price will be 33% reduced. E.g. from 1000 credits to 666 credits.  
+`"discount" "33%"` - price will be 30% reduced. E.g. from 1000 credits to 700 credits.  
 
-`"discount" "150"` - price will be reduced by 100 credits. E.g. from 1000 credits to 850 credits.  
+`"discount" "150"` - price will be reduced by 150 credits. E.g. from 1000 credits to 850 credits.  
 `"discount" "500"` - price will be reduced by 500 credits. E.g. from 1000 credits to 500 credits.  
 
 `"discount" "-10%"` - price will be 10% increased. E.g. from 1000 credits to 1100 credits.  
