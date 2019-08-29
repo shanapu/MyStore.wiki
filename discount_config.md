@@ -91,13 +91,13 @@ Let us write this example:
 ### `"type"` or `"item"`
 
 ##### `"type"`
-You can discount all items of a specific type.
+You can discount all items of a specific type.  
 Use the same "type" which is used in items.txt for item types.
 
 You can use `"type" "all"` to discount all items from all types.
 
 ##### `"item"`
-You can discount one specific item or bundle.
+You can discount one specific item or bundle.  
 Use the "unique_id" which is used in items.txt for items and bundles.
 
 You can use `"item" "all"` to discount all items. (same as `"type" "all"`)
@@ -138,40 +138,42 @@ The amount a item will be reduced or increased.
 ***
 
 ### `"player"`
-The minimal amount of players on server before discount become active. 
+The minimal amount of players on server before discount become active.   
 _Optional attribute  - Default value 0._
 
 ***
 
 ### `"nomsg"`
-Should the start, the end and activity of the discount announced? 0 - no / 1 - yes.
+Should the start, the end and activity of the discount announced? 0 - no / 1 - yes.  
 _Optional attribute  - Default value 0._
 
 ***
 
 ### `"noplans"`
-Should a item with a plan/subscription NOT be reduced?  0 - no / 1 - yes.
+Should a item with a plan/subscription NOT be reduced?  0 - no / 1 - yes.  
 _Optional attribute  - Default value 0._
 
 ***
 
 ### `"flags"`
 Only player with these certain flags will get this discount.
-No flags will give this discount to all player.
+No flags will give this discount to all player.   
 _Optional attribute  - Default value ""._
 
 ***
 
 ### `"Exclude"`
 ##### `"type"`
-The discount exlude all items of this specific type from price reduction.
+The discount exlude all items of this specific type from price reduction.  
 Use the same "type" which is used in items.txt for item types.
 
 ##### `"item"`
-The discount exlude this specific item from price reduction.
+The discount exlude this specific item from price reduction.  
 Use the "unique_id" which is used in items.txt for items and bundles.
-
-_`"type"` and `"item"` can be used together to exclude discount items from a type and other single items._
+  
+_`"type"` and `"item"` can be used together to exclude discount items from a type and other single items._  
+  
+_Optional attribute._
 
 
 ***
