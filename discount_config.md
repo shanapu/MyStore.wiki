@@ -1,8 +1,9 @@
 # Discount config file
 
-This page deals only with the [confile file](https://github.com/shanapu/MyStore/blob/master/addons/sourcemod/configs/MyStore/discount.txt) of the discount module.
+This page deals only with the [confile file](https://github.com/shanapu/MyStore/blob/master/addons/sourcemod/configs/MyStore/discount.txt) of the discount module.  
 More general information about the plugin can be found in the [discount module wiki page](https://github.com/shanapu/MyStore/wiki/discount).
 
+## Key Tree
 ```
 "Discount"                                // Root name of the Keyvalue tree - no influence, not used
 {
@@ -85,15 +86,17 @@ Let us write this example:
 `"time" "* 12-23 * 06-06 *"` = only active daily from 12am till 23pm in june  
 
 
-#### `"type"` or `"item"`
+***
 
-##### "type"
+### `"type"` or `"item"`
+
+##### `"type"`
 You can discount all items of a specific type.
 Use the same "type" which is used in items.txt for item types.
 
 You can use `"type" "all"` to discount all items from all types.
 
-##### "item"
+##### `"item"`
 You can discount one specific item or bundle.
 Use the "unique_id" which is used in items.txt for items and bundles.
 
@@ -103,7 +106,9 @@ You can use `"item" "all"` to discount all items. (same as `"type" "all"`)
 _`"type"` and `"item"` can be used together to discount items from a type with a single item from other type._
 
 
-#### `discount`
+***
+
+### `"discount"`
 The amount a item will be reduced or increased. 
 ```
 // "discount" "<value>%" - with %, you get a percentage discount
@@ -130,30 +135,46 @@ The amount a item will be reduced or increased.
 `"discount" "-150"` - price will be increased by 150 credits. E.g. from 1000 credits to 1150 credits.  
 
 
-#### `player`
+***
+
+### `"player"`
 The minimal amount of players on server before discount become active. 
 _Optional attribute  - Default value 0._
 
-#### `nomsg`
+***
+
+### `"nomsg"`
 Should the start, the end and activity of the discount announced? 0 - no / 1 - yes.
 _Optional attribute  - Default value 0._
 
-#### `noplans`
+***
+
+### `"noplans"`
 Should a item with a plan/subscription NOT be reduced?  0 - no / 1 - yes.
 _Optional attribute  - Default value 0._
 
-#### `flags`
+***
+
+### `"flags"`
 Only player with these certain flags will get this discount.
 No flags will give this discount to all player.
 _Optional attribute  - Default value ""._
 
-#### `Exclude`
-##### "type"
+***
+
+### `"Exclude"`
+##### `"type"`
 The discount exlude all items of this specific type from price reduction.
 Use the same "type" which is used in items.txt for item types.
 
-##### "item"
+##### `"item"`
 The discount exlude this specific item from price reduction.
 Use the "unique_id" which is used in items.txt for items and bundles.
 
 _`"type"` and `"item"` can be used together to exclude discount items from a type and other single items._
+
+
+***
+
+
+Check the [confile file](https://github.com/shanapu/MyStore/blob/master/addons/sourcemod/configs/MyStore/discount.txt) for more examples.
