@@ -11,6 +11,19 @@ The translation file `MyStore.phrases.txt` in `./addons/sourcemod/translation/` 
   * Still corrupt? [Report an Bug](https://github.com/shanapu/MyStore/issues/new/choose)
 
 ---
+### I have this error:  `[SM] Failed to load plugin "mystore_XXXXX.smx": Unable to load plugin (no debug string table)`
+
+You are using binaries (.smx) compiled for a newer version of sourcemod than you installed on your server.  
+  * Check your sourcemod installtion version by type `sm version` in server console.
+
+**Either** install right MyStore version
+  * Download [MyStore build package](https://shanapu.de/MyStore/) matching your sourcemod server version. (Compiled with Sourcemod 1.XX) 
+  
+**or** update sourcemod
+
+  * Check alliedmodders wiki for full [sourcemod upgrading guide](https://wiki.alliedmods.net/Upgrading_SourceMod)
+
+---
 ### I have this error:  `[SM] Exception reported: Language phrase "xxxxx_xxxxxx" not found`
 
 There is a missing phrase in `MyStore.phrases.txt`. Most likely outdated.

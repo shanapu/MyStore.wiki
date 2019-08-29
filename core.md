@@ -1,6 +1,8 @@
 # MyStore - Core plugin
 
-The core is the main plugin of the store. Without it, nothing works. It handles the sql connection, all database querys and is connected to all modules through natives and forwards. The core is responsible for checking flags, logging events & errors, reading the items config and building the store item menus.
+The core is the main plugin of the store. Without it, nothing works.
+It handles the sql connection, all database querys and is connected to all modules through natives and forwards.
+The core is responsible for checking flags, logging events & errors, reading the items config and building the store item menus.
 
 ### Available commands
 
@@ -18,7 +20,8 @@ sm_reloadconfig
 sm_givecredits
 sm_resetplayer
 ```
-### ConVars
+
+### Console Variables (`.csgo/cfg/sourcemod/mystore/core.cfg`)
 ```
 // Enable/disable plugin
 // -

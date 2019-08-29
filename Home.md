@@ -13,11 +13,11 @@
 * [~~Configs general~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Item config~~](https://github.com/shanapu/MyStore/wiki/ ) - items.txt
     * [~~Earnings config~~](https://github.com/shanapu/MyStore/wiki/ ) - earning.txt
-    * [~~Discount config~~](https://github.com/shanapu/MyStore/wiki/ ) - discount.txt
+    * [Discount config](https://github.com/shanapu/MyStore/wiki/discount_config) - discount.txt
     * [~~Default items config~~](https://github.com/shanapu/MyStore/wiki/ ) - defaultitems.txt
 * [~~Misc modules general~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Default item misc module~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Discount misc module~~](https://github.com/shanapu/MyStore/wiki/ )
+    * [Discount misc module](https://github.com/shanapu/MyStore/wiki/discount)
     * [~~Dosh misc module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Earnings misc module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Gift misc module~~](https://github.com/shanapu/MyStore/wiki/ )
