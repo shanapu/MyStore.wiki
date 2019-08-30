@@ -10,6 +10,10 @@ Basic knowledge in Sourcemod and in handling a cs:go server, using a web browser
 * mysql database server (no SQLite)
 * FastDL webserver for resources
 
+#### Optional requirements
+
+* [SteamWorks extention](https://forums.alliedmods.net/showthread.php?t=229556) - required for earning module to check for steamgroup member.
+
 ## Uploading/Installing
 
 1. Download the [**latest release**](https://shanapu.de/MyJailbreak/) and unzip somewhere
