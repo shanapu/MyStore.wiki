@@ -47,7 +47,7 @@ sm_daily - Recieve your daily credits
 
 ### Optional requirements
 
-SteamWorks extention - required for steam api query to check for steamgroup member.
+[SteamWorks extention](https://forums.alliedmods.net/showthread.php?t=229556) - required for steam api query to check for steamgroup member.
 
 
 ### Limitations
