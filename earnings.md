@@ -13,7 +13,7 @@ Daily rewards can be claimed every 24 hours for 7 days in a row to master the ch
 
 ![](https://shanapu.de/MyStore/images/earnings.png "MyStore - Earnings chat notifications")
   
-![](https://shanapu.de/MyStore/images/daily.png "MyStore - Earnings daily reward chat notifications"
+![](https://shanapu.de/MyStore/images/daily.png "MyStore - Earnings daily reward chat notifications")
 
 
 ### How it works
