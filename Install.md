@@ -16,7 +16,7 @@ Basic knowledge in Sourcemod and in handling a cs:go server, using a web browser
 
 ## Uploading/Installing
 
-1. Download the [**latest release**](https://shanapu.de/MyJailbreak/) and unzip somewhere
+1. Download the [**latest release**](https://shanapu.de/MyStore/) and unzip somewhere
 2. Open **gameserver** folder and upload the folders ```addons/```, ```materials/```, ```models/```, ```particles/``` & ``` sound/``` to **your gameservers** root ```csgo/``` directory  
 3. Open **fastDL** folder and upload the folders ```materials/```, ```models/```, ```particles/``` & ```sound/``` in the fastDL/ directory* to **your FastDownload server**
 4. Open on your server the file ```./addons/sourcemod/configs/database.cfg``` in an editor and add following part:
@@ -144,7 +144,7 @@ If the install failed, and some or all MyStore plugins shows ```<Error>``` check
 
 1. Backup all your existing config files at ```./addons/sourcemod/configs/mystore```
     * Backup your database tables - safty first!
-2. Download the [**latest release**](https://shanapu.de/MyJailbreak/) and unzip somewhere
+2. Download the [**latest release**](https://shanapu.de/MyStore/) and unzip somewhere
 3. Open **gameserver/addons/sourcemod** folder, upload and overwrite the folder ```plugins/```, ```scripting``` & ```translation/``` to **your** root ```csgo/addons/sourcemod``` directory. Overwrite files if asked.
 4. Open **gameserver** folder and upload the folders ```materials/```, ```models/```, ```particles/``` & ``` sound/``` to **your** root ```csgo/``` directory. **DON'T overwrite** files if asked. Just add the new ones.
 5. Open **fastDL** folder and upload the folders ```materials/```, ```models/```, ```particles/``` & ```sound/``` in the fastDL/ directory* to **your FastDownload server**. **DON'T overwrite** files if asked. Just add the new ones.

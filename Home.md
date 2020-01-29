@@ -1,31 +1,33 @@
 # Welcome to the MyStore wiki!
 
+**Please note that the wiki as well as the plugin is work in progress! Many things are incomplete and can change over time!**
 
 ### Important links
 * [**Installation guide**](https://github.com/shanapu/MyStore/wiki/Install)
 * [**Download**](https://shanapu.de/MyStore/)
-* [**FAQ**](https://github.com/shanapu/MyStore/wiki/FAQ)
+* [**FAQ**](https://github.com/shanapu/MyStore/wiki/FAQ) - **Frequently Asked Questions**
 * [**Report Bug / Feature Request**](https://github.com/shanapu/MyStore/issues/new/choose)
 
 ### Content
 
 * [Core plugin](https://github.com/shanapu/MyStore/wiki/core)
-* [~~Configs general~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Item config~~](https://github.com/shanapu/MyStore/wiki/ ) - items.txt
+* [Configs general](https://github.com/shanapu/MyStore/wiki/configs) - .cfg & .txt
+    * [Item config](https://github.com/shanapu/MyStore/wiki/items_config) - items.txt
     * [Earnings config](https://github.com/shanapu/MyStore/wiki/earnings_config ) - earnings.txt
     * [Discount config](https://github.com/shanapu/MyStore/wiki/discount_config) - discount.txt
     * [~~Default items config~~](https://github.com/shanapu/MyStore/wiki/ ) - defaultitems.txt
-* [~~Misc modules general~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Default item misc module~~](https://github.com/shanapu/MyStore/wiki/ )
+* Misc modules
+    * [~~Default item misc module~~](https://github.com/shanapu/MyStore/wiki/default )
     * [Discount misc module](https://github.com/shanapu/MyStore/wiki/discount)
-    * [~~Dosh misc module~~](https://github.com/shanapu/MyStore/wiki/ )
+    * [Dosh misc module](https://github.com/shanapu/MyStore/wiki/dosh )
+    * [Drop misc module](https://github.com/shanapu/MyStore/wiki/drop )
     * [Earnings misc module](https://github.com/shanapu/MyStore/wiki/earnings )
-    * [~~Gift misc module~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~HUD misc module~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Lootbox misc module~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Sell misc module~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Toplists misc module~~](https://github.com/shanapu/MyStore/wiki/ )
-    * [~~Voucher misc module~~](https://github.com/shanapu/MyStore/wiki/ )
+    * [Gift misc module](https://github.com/shanapu/MyStore/wiki/gift )
+    * [~~HUD misc module~~](https://github.com/shanapu/MyStore/wiki/hud )
+    * [~~Lootbox misc module~~](https://github.com/shanapu/MyStore/wiki/lootbox )
+    * [Sell misc module](https://github.com/shanapu/MyStore/wiki/sell )
+    * [Toplists misc module](https://github.com/shanapu/MyStore/wiki/toplists )
+    * [~~Voucher misc module~~](https://github.com/shanapu/MyStore/wiki/voucher )
 * [~~Item modules general~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Admin item module~~](https://github.com/shanapu/MyStore/wiki/ ) - Flags & groups
     * [~~Attachment item module~~](https://github.com/shanapu/MyStore/wiki/ ) - Hat, masks, wings & ...
@@ -74,7 +76,7 @@
     * [~~Trail item module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Weapon item module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Weapon model item module~~](https://github.com/shanapu/MyStore/wiki/ )
-* [~~Gamble modules general~~](https://github.com/shanapu/MyStore/wiki/ )
+* Gamble modules
     * [~~Coinflip gamble module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Crowns gamble module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Dice gamble module~~](https://github.com/shanapu/MyStore/wiki/ )
@@ -82,7 +84,7 @@
     * [~~Roulette gamble module~~](https://github.com/shanapu/MyStore/wiki/ )
     * [~~Teambet gamble module~~](https://github.com/shanapu/MyStore/wiki/ )
 * [~~Translations~~](https://github.com/shanapu/MyStore/wiki/ )
-* [~~Compile MyStore~~](https://github.com/shanapu/MyStore/wiki/ )
+* [Compile MyStore](https://github.com/shanapu/MyStore/wiki/compile )
 * [~~Performance tip~~](https://github.com/shanapu/MyStore/wiki/ )
 
 coded with ![](http://shanapu.de/githearth-small.png) free software

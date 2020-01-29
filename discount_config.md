@@ -1,4 +1,4 @@
-# Discount config file
+# Discount config file - `.csgo/addons/sourcemod/configs/MyStore/discounts.txt`
 
 This page deals only with the [confile file](https://github.com/shanapu/MyStore/blob/master/addons/sourcemod/configs/MyStore/discount.txt) of the discount module.  
 More general information about the plugin can be found in the [discount module wiki page](https://github.com/shanapu/MyStore/wiki/discount).

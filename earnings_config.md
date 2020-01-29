@@ -1,6 +1,6 @@
-# Earnings config file
+# Earnings config file - `.csgo/addons/sourcemod/configs/MyStore/earnings.txt`
 
-This page deals only with the [confile file](https://github.com/shanapu/MyStore/blob/master/addons/sourcemod/configs/MyStore/earnings.txt) of the earnings module.  
+This page deals only with the [config file](https://github.com/shanapu/MyStore/blob/master/addons/sourcemod/configs/MyStore/earnings.txt) of the earnings module.  
 More general information about the plugin can be found in the [earnings module wiki page](https://github.com/shanapu/MyStore/wiki/earnings).
 
 ## Key Tree
@@ -327,7 +327,7 @@ _Optional attribute  - Default value 0._
 
 ### `"Dailys"`
 Graduation of daily rewards.  
-Keep the keys `"1"` - `"7"` for the seven workdays. More or less is not possible.  
+Keep the keys `"1"` - `"7"` for the seven weekdays. More or less is not possible.  
 To disable daily rewards for a group set key `"1"` value to `"-1"`.  
 ```
 "Dailys"
